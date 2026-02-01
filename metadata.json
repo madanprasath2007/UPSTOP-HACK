@@ -1,0 +1,8 @@
+{
+  "name": "AceHire AI Interviewer",
+  "description": "A professional AI-powered technical interview simulator that adapts difficulty based on performance, enforces time limits, and provides a comprehensive readiness evaluation.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ]
+}
